@@ -1,0 +1,8 @@
+Limitation,Description
+Rating-Based Sentiment Labels,Star ratings may not always reflect the actual sentiment expressed in reviews.
+Class Imbalance,Unequal sentiment class distribution may affect classification performance.
+Limited Context Understanding,TF-IDF captures lexical patterns but has limited understanding of deeper context.
+Multilingual and Code-Mixed Language,"Malay-English code-switching, slang and informal expressions may introduce classification challenges."
+Vocabulary Limitations,Rare or unseen words may not be represented in the fitted vocabulary.
+Duplicate Review Handling,Removing conflicting and duplicate reviews may change the original class distribution.
+Validation-Based Evaluation,Initial results are based on validation data rather than final testing data.

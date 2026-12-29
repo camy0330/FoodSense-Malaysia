@@ -1,0 +1,15 @@
+Feature,Available_in_Unigram,Available_in_Unigram_Bigram
+not good,False,True
+not bad,False,True
+not delicious,False,True
+no taste,False,True
+not fresh,False,True
+tidak sedap,False,False
+tidak bagus,False,False
+tidak mahal,False,False
+kurang sedap,False,False
+bukan fresh,False,False
+sangat sedap,False,False
+good food,False,True
+bad service,False,True
+very delicious,False,True

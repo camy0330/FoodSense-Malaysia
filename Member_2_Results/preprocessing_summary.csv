@@ -1,0 +1,9 @@
+Metric,Value
+Reviews before preprocessing,222015.0
+Reviews after preprocessing,222011.0
+Empty reviews removed,4.0
+Reviews modified,217799.0
+Average original word count,17.85
+Average cleaned word count,18.08
+Normalisation dictionary size,20.0
+Negation vocabulary size,10.0

@@ -1,0 +1,3 @@
+Configuration,Ngram_Range,Maximum_Features,Actual_Features,Training_Samples,Validation_Samples,Testing_Samples,Nonzero_Training_Values
+TF-IDF Unigram,"(1,1)",30000,20270,155126,19391,19391,2641726
+TF-IDF Unigram + Bigram,"(1,2)",30000,30000,155126,19391,19391,4446541

@@ -1,0 +1,9 @@
+Finding,Description
+Selected Baseline Model,Logistic Regression - Unigram + Bigram achieved the highest validation Macro F1-score of 0.6562.
+Baseline Accuracy,The selected baseline achieved validation accuracy of 0.8595.
+Comparison with Majority Baseline,Macro F1 increased by 0.3631 compared with the majority-class baseline.
+Bigram Impact Without Class Weight,Macro F1 increased by 0.0240 when bigrams were included.
+Bigram Impact With Class Weight,Macro F1 increased by 0.0224 when bigrams were included in balanced models.
+Class Weight Impact on Unigram,Macro F1 increased by 0.0016 after applying class weighting.
+Class Weight Impact on Bigram,Macro F1 decreased by 0.0000 after applying class weighting.
+Evaluation Scope,All initial findings are based on the validation dataset. Final testing is reserved for Member 4.
