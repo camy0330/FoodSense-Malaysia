@@ -1,0 +1,5 @@
+Model,Group,Reviews,Macro_F1
+XLM-RoBERTa (A),Two or more Malay words,37,0.7654
+XLM-RoBERTa (A),All other reviews,19354,0.7078
+English RoBERTa (G),Two or more Malay words,37,0.554
+English RoBERTa (G),All other reviews,19354,0.7187
