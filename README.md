@@ -20,6 +20,9 @@ https://www.kaggle.com/datasets/choonkhonng/malaysia-restaurant-review-datasets
 We use `GoogleReview_data_cleaned.csv`. The notebook downloads it from Kaggle, so it is not stored in this repository.
 
 ## How to run
-1. Add the Drive folder as a shortcut in My Drive.
-2. Open the notebook in Google Colab and select a T4 GPU.
-3. Run the section you need.
+1. Open `FoodSense_Malaysia.ipynb` and click **Open In Colab**.
+2. For Section 3, select **Runtime > Change runtime type > T4 GPU**.
+3. Run only the section you need. Section 3 runs on its own.
+4. To rerun Section 1 or 2, run the "Start Here" cell first.
+
+Google Drive is not needed. Avoid **Run all**, because it overwrites the manual labels in Section 1.
