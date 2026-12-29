@@ -1,0 +1,91 @@
+Review,Rating,Sentiment,Manual_Language,Manual_Sentiment,Linguistic_Notes
+Worst service ever... Didnt even take order although waited for 30 minutes ...waiters are rude... Totally disappointed.,1,Negative,English,Negative,"Missing apostrophe (""Didnt""); ellipsis used"
+"service was bad, waited at least 15 minutes just to get notice and ask have you ordered? 😒the drinks order lady was quite rude to us and we couldn't really understand",1,Negative,English,Negative,"Emoji (😒); grammar error (""get notice""); possibly truncated"
+Kuih was good. As for the lesson learning how to make Angku not worth it  Practically just give u some rice dough n ask u to put together w bean paste that it n they steam it for u to take back the 2 Angku u make Oh yeh ask u to watch some movie about the Paranakan culture w nice aircon.,2,Negative,Malaysian English,Mixed,"Local terms (""Kuih"", ""Angku"", ""Paranakan"", ""aircon""); SMS shorthand (""u"", ""n"", ""w""); mixed sentiment"
+"First and last. Ordered mango duck, midin with garlic, drunken chicken, yam basket. Fast service, bad atmosphere, normal taste. Had an ant in the midin with garlic dish, asked the waiter to come, he just silently take the dish away, no",1,Negative,Malaysian English,Negative,"Local dish (""midin""); truncated text at end (""no"")"
+"Had tried based on the review. Ordered Assam pedas fish, curry laksa, pai tei and sambal kangkung. Pai tei is not my taste as the filing is too sweet. Asam Pedas is nice as stingray fish is fresh. Sambal kangkung is too spicy and hot. Order hot barley but it is not hot. Will not come again..",2,Negative,Malaysian English,Mixed,"Local dishes (""Assam pedas"", ""curry laksa"", ""pai tei"", ""sambal kangkung""); typo (""filing""); mixed aspects"
+Went to have breakfast on Sat. Coffee served wasn't hot and fish head in noodle is not fresh.,2,Negative,English,Negative,"Abbreviation (""Sat""); minor grammar (""in noodle"")"
+Ordered lamb rip and fish n chip. Very oily and terrible taste. Not worth at all. Western Chinese hawker taste much better.,1,Negative,Malaysian English,Negative,"Typo (""lamb rip"" for rib); shorthand (""n""); local term (""hawker"")"
+"As many people said, super lousy service and very overpriced food. Portion is small and food so so only. But the worst is their service and pricing which sucks big time. Avoid like a disease. No more next time.",1,Negative,Malaysian English,Negative,"Colloquial phrasing (""so so only"", ""No more next time"")"
+Food is not good,2,Negative,English,Negative,"Short, direct negative statement"
+No good food at all. Also expensive,1,Negative,English,Negative,"Short, direct negative statement"
+Mother’s day dinner. This was probably the worst Japanese restaurant i’ve ever been to. The restaurant was very poorly ventilated. Avoid at all cost if you don’t want to smell like a fry-up by the end of the night. Found a really long,1,Negative,English,Negative,"Truncated text at end (""Found a really long""); lowercase ""i've"""
+Foods no as good as expected. Foods is normal with small portion. The ginger chicken is quite good but served like leftover. The chicken bones are more than the meat. Price is on the higher side as you can see from the decorations. May not going to have my meal in this place again.,2,Negative,English,Negative,"Minor grammar errors (""Foods no as good"", ""May not going to"")"
+"It wasn't good enough for the quality of ice cream for the price it's charging, most people go just for the atmosphere of the place",2,Negative,English,Negative,Run-on sentence
+Poor  service. Foods tasty. Price a bit expensive.,2,Negative,English,Mixed,"Mixed sentiment (tasty food vs poor service & price); ""Foods"""
+"Went there on a sunday (17 Nov) at 2.15pm it was already locked and closed. It is stated that it closes at 3pm, might as well change the opening hours...",1,Negative,English,Negative,"Lowercase ""sunday""; ellipsis"
+Delicious food,1,Negative,English,Positive,Rating mismatch: 1-star/Negative label vs Positive text
+"One after another, the items were unavailable. First waitress tells me the workers dont wanna make bread dishes anymore (thats right, dont want to, not cant). Then theyre out of curry, then theyre out of breast meat. This is all at 7 pm.",2,Negative,English,Negative,"Missing apostrophes (""dont"", ""thats"", ""theyre"", ""cant""); informal (""wanna"")"
+It's fine,2,Negative,English,Neutral,Rating mismatch: 2-star/Negative label vs Neutral text
+"We ordered salted egg squid, garlic and ginger clams and nasi lemak. Only nasi lemak is good. Salted egg squid is a no no, the worst salted egg squid I have ever tried. The garlic and ginger clams is very salty, is terrible. The taste is",2,Negative,Malaysian English,Negative,"Local dish (""nasi lemak""); truncated text at end (""The taste is"")"
+Nasi lemak otak otak ... nasi lemak dan sambal is good but the otak otak is very auwful ... batam otak otak more delicious than it.,1,Negative,English / Malay,Mixed,"Malay code-switching (""dan"", ""Nasi lemak"", ""otak otak"", ""sambal""); typo (""auwful"")"
+Good food even not Soo classy places. Food is tasty. Try dine in with SOP. Here not a concern Diner.,2,Negative,Malaysian English,Positive,"Rating mismatch: 2-star/Negative vs Positive text; local term (""SOP"")"
+"Today is not a good day for me, i was very disappointed to the lady staff at Aliyaa, i was passing by and suddenly she saw me an angry terrible face,She's very rude and doesn't know how to respect customer",2,Negative,English,Negative,"Lowercase ""i""; grammar/punctuation issues (""saw me an angry terrible face"")"
+"Service and wine was great but for the cost,  the Food was not up to par. Steak had quite abit of connective tissue still on and the truffle sauce ordered just taste like a pan sauce",1,Negative,English,Mixed,"Mixed sentiment (great service/wine vs subpar food); typo (""abit"")"
+"The food is ok but the service is at the lowest..price is equal to food taste somehow it just the service given to the customer is improperly delivered, hopefully they will upgrade the service quality sooner possible",1,Negative,English,Mixed,Mixed sentiment (food ok vs poor service); run-on sentence
+"Great interior and nice environment, looking like a indoor garden. Very famous with their furniture which made out of out-of-usual materials. Double as guest house with a total new and refreshing design.",2,Negative,English,Positive,Rating mismatch: 2-star/Negative label vs Positive text
+Cheap & small portion dimsum served in this restaurant.Good to grab a bite here.,2,Negative,Malaysian English,Positive,"Rating mismatch: 2-star/Negative vs Positive text; local term (""dimsum"")"
+"Be careful with all the fake reviews,  food is not good , service is very bad . We tried prawns , tofu and fish , all , all comments below I believe are paid because all other customers also complained food is bad , food is very bad guys , penang is food heaven find some other shop",1,Negative,Malaysian English,Negative,"Local reference (""penang""); run-on sentence; spacing around commas"
+"I mean if you’re gonna serve a RM40+ Pasta, you better make sure it’s goood.... not sauces from a can. And diluted carbonara. Atrocious. Rather have the pasta at Fahrenheit for half the price but wayyyyyyy better and fresher.",1,Negative,Malaysian English,Negative,"Local currency/place (""RM40+"", ""Fahrenheit""); elongated words (""goood"", ""wayyyyyyy"")"
+On of worts kicthen...poor serve...no taste food expencive,1,Negative,English,Negative,"Multiple typos (""On"", ""worts"", ""kicthen"", ""expencive"")"
+The restaurant doesn't exist.,1,Negative,English,Negative,Factual closure/non-existence report
+Not bad,3,Neutral,English,Neutral,Short mild/neutral expression
+"Edit: standards have dropped. Fried chicken can sometimes be a little soggy and sambal not consistent, sometimes taste nice and sometimes meh. Anchovies still weak.",3,Neutral,Malaysian English,Mixed,"Local term (""sambal""); colloquialism (""meh"")"
+"Food is generally acceptable, hygine need more improvement",3,Neutral,English,Mixed,"Typo (""hygine""); mixed sentiment"
+Chinese songs... beer is ok with cheap price(definitely an attraction) but I was hoping for something much more Euro than Chinese house....upstairs violin was interestingly good which puts this at 3 stars or else only a solid 2...,3,Neutral,English,Mixed,Mixed sentiment with explicit star justification
+A brekkie place,3,Neutral,English,Neutral,"Slang (""brekkie""); purely descriptive"
+"Good view, average food",3,Neutral,English,Mixed,Mixed sentiment (good view vs average food)
+Only salted eggs crabs good other normal la.,3,Neutral,Malaysian English,Mixed,"Malaysian particle (""la""); mixed sentiment"
+Nice food,3,Neutral,English,Positive,Rating mismatch: 3-star/Neutral label vs Positive text
+"Food is nice,service is ok..price reasonable.😋but the toilet is disgusting 😖",3,Neutral,English,Mixed,"Emojis (😋, 😖); mixed sentiment (nice food vs disgusting toilet)"
+"I think ordinary, not good, not expensive, cheap food",3,Neutral,English,Neutral,Explicitly neutral/ordinary assessment
+We've tried almost everyrhing here.Well I find it just ok and sometimes much better.I don't like the fries as they use the frozen type. Should have use freshly cut,3,Neutral,English,Mixed,"Typo (""everyrhing""); missing spaces after periods"
+"Tried Longhair ABC stall for his White Lady👍👍, Xin Xin nasi lemak👍👍, Authentic China Delight fried dumpling👍👍👍, fish meat mee hoon soup 👍👍👍, Filipino stall👍👍👍, Pork leg rice china street👍👍👍, Irene's popia👍👍👍👍, aiyyyoo so many things to eat here and must try",3,Neutral,Malaysian English,Positive,"Rating mismatch: 3-star/Neutral vs Positive text; local dishes & ""aiyyyoo""; 19x 👍 emojis"
+"Nice atmosphere, cute household items to look at however the coffee is inconsistent. My first visit the coffee was good and smooth. 2 visit still smooth but weak, and this morning it was even weaker so I decided to go to Awesome cafe next door and that was much better!!!",3,Neutral,English,Mixed,"Mixed sentiment; ""2 visit"" instead of ""2nd visit"""
+Came here for lunch and had the 3 course menu. We had the scallops as starters and thought it was slightly over cooked and much too salty. My main was a Prawn Pasta which was okay and dessert was an espresso parfait with honeycomb. Overall,3,Neutral,English,Mixed,"Truncated text at end (""Overall"")"
+"Exciting & well curated menu trying to embrace local produce & flavours, in this case I don't fancy getting a foie gras course in the menu.Service is only amateur, I gave my feedback to the server who asked for opinion",3,Neutral,English,Mixed,Mixed sentiment (exciting menu vs amateur service); missing space after period
+"Came here for dessert the sago gula Melaka after having lunch at Chocha cafe nearby , the air conditioner not really working here as it's hot & stuffy inside the cafe . I came here before for lunch some months ago and it was not so hot . We waited for almost 30 minutes for our desserts , that's kind of long .",3,Neutral,Malaysian English,Negative,"Rating mismatch: 3-star/Neutral vs Negative text; local dessert (""sago gula Melaka"")"
+Nice vegetarian and organic food. Serve refreshing Fruit Tea too.,3,Neutral,English,Positive,Rating mismatch: 3-star/Neutral label vs Positive text
+Maybe for the Malays it can be 4 starsFor us it's only soso.  Yes something different.  But not a must try.  If your living around this area for a few days.  Then by all means,3,Neutral,Malaysian English,Neutral,"Local demographic ref (""Malays""); colloquial (""soso""); typo (""your""); missing space"
+Serious friend ... tosea delicious..blue cofee delicious ...,3,Neutral,Malaysian English,Positive,"Rating mismatch: 3-star/Neutral vs Positive text; local dish (""tosea""); typo (""cofee"")"
+The food is nice. Just that it's a little pricey.,3,Neutral,English,Mixed,Mixed sentiment (nice food vs pricey)
+Great cafe. Lots of tourist came here chilling and relaxing their mind watching the environment. I came here before with my friends and I had a great experience though. Loved being here. Wish I could come again soon.,3,Neutral,English,Positive,Rating mismatch: 3-star/Neutral label vs Positive text
+"Very expensive mediocre croissant. With just a little slab of butter and jam at the side, one croissant cost you RM16 without tax 6% and service 10% added on yet.",3,Neutral,Malaysian English,Negative,"Rating mismatch: 3-star/Neutral vs Negative text; local currency (""RM16"")"
+Wrote my name in the counter and waited outside. Waitress called to enter after 15 minutes. Waitress not friendly.,3,Neutral,English,Negative,Rating mismatch: 3-star/Neutral label vs Negative text
+Great and affordable food,3,Neutral,English,Positive,Rating mismatch: 3-star/Neutral label vs Positive text
+"I had chowder, coconut prawns and Tandoori Halibut. The prawns and halibut were good however the chowder was served having already formed a skin on top. It was also not seasoned very well nor did it have a smokey flavour. The Tandoori",3,Neutral,English,Mixed,"Truncated text at end (""The Tandoori""); mixed dish reviews"
+"Was here for a casual dinner.  Friendly staff and relaxing atmosphere, right on the beach.  The only seafood we have was steam prawn.  Not very good as the prawns were not fresh.  The other foods are just average.",3,Neutral,English,Mixed,Mixed sentiment (friendly staff/atmosphere vs not fresh prawns)
+Average food.,3,Neutral,English,Neutral,"Short, explicitly neutral statement"
+"From Germans for Germans, meat is Halal, but still tastes fine. Seating massively poor, otherwise gites food counter",3,Neutral,English,Mixed,"Local/religious term (""Halal""); typo (""gites"" for good?)"
+Food is nice but price bit high and less choices,3,Neutral,English,Mixed,Mixed sentiment (nice food vs high price & less choices)
+Chicken rice is a bit expensive,3,Neutral,Malaysian English,Negative,"Rating mismatch: 3-star/Neutral vs Negative complaint; local dish (""Chicken rice"")"
+"Great service , great food . Served by Anik 👍🏻 thank you .",5,Positive,English,Positive,Emoji (👍🏻); spacing before punctuation
+fantastic lunch !!!,5,Positive,English,Positive,Lowercase start; multiple exclamation marks
+For now org no covid. The place is also a village atmosphere. Good,5,Positive,English / Malay,Positive,"Malay abbreviation (""org"" for orang)"
+Served really tasty thai food!,5,Positive,English,Positive,"Lowercase ""thai"""
+"There are lots of delicious foods, great.",5,Positive,English,Positive,"Minor grammar (""foods"")"
+Seafood teppanyaki taste fabulous. The teppanyaki sauce highlighted the taste of the scallop. The Japanese rice taste very good,5,Positive,English,Positive,"Subject-verb agreement (""taste"" instead of ""tastes"")"
+Very nice food but pricey,4,Positive,English,Mixed,Mixed sentiment (nice food vs pricey) despite 4-star rating
+I enjoyed the triple meat chicken rice. Very delicious. Their chilli paste is wonderful. There was a dark chilli paste which was great. Portion was good. Rajennd recommends!,5,Positive,Malaysian English,Positive,"Local dish (""triple meat chicken rice""); third-person sign-off"
+Tasty nyonya foods,5,Positive,Malaysian English,Positive,"Local cuisine (""nyonya"")"
+Such a nice restaurant with delicious food and friendly staff specially Shafeeq aldun 👍🏻👍🏻,5,Positive,English,Positive,"Emojis (👍🏻👍🏻); ""specially"" for especially"
+One of best Italian restaurant in KL. Enjoyed most of food. Especially they have great truffles.,5,Positive,Malaysian English,Positive,"Local location (""KL""); missing articles"
+Nice foods but the staff serving n cleaning very slow n need to be improved,4,Positive,English,Mixed,"SMS shorthand (""n""); mixed sentiment (nice food vs slow service)"
+Love the assam pedas fish.,5,Positive,Malaysian English,Positive,"Local dish (""assam pedas"")"
+"The meal was small and clever, and the boss's commentary was very detailed and rich. After the meal, the taste buds and the head were full. The price may be a bit high but it is worth it~",5,Positive,English,Positive,"Translated/idiomatic phrasing (""small and clever"", ""head were full""); tilde (~)"
+Great place with live music,4,Positive,English,Positive,Short positive review
+"Wonderful place for Tex-Mex and a chance to try some of the more authentic Mexican dishes.  I would go for their honey habanero fish tacos, shortrib beef & avocado tacos, and a main of sizzling seafood fajitas, ending the meal with good old churros or apple enchiladas. Thumbs up!",5,Positive,English,Positive,Detailed positive dish recommendations
+"Always crowded in the afternoon, with good food and drinks.",4,Positive,English,Positive,Positive review
+Pricey but good vibes,4,Positive,English,Mixed,Mixed sentiment (pricey vs good vibes) despite 4-star rating
+"Quality food , good environment and very good service, price may be a little on the high side but it's worth every single cent . Highly recommended",5,Positive,English,Positive,Spacing before punctuation; minor price caveat
+"Good variety of food offered, definitely one of the better buffets in Penang!",4,Positive,Malaysian English,Positive,"Local location (""Penang"")"
+"Excellent food, nice ambience",5,Positive,English,Positive,Short positive review
+Very cozy setup. Pricey.,5,Positive,English,Mixed,Mixed sentiment (cozy vs pricey) despite 5-star rating
+"Nice food at reasonable price, nice place to hangout. Good service",5,Positive,English,Positive,Positive review
+Recommended.Delicious 😋 especially butter chicken and chicken masala.Here serve vegetarian as well 👍🏼,5,Positive,English,Positive,"Emojis (😋, 👍🏼); missing spaces after periods"
+"Great ambiance with good food and good coffee. Good place for brunch, definitely will recommend it!!",5,Positive,English,Positive,Double exclamation mark
+Nice foods!,4,Positive,English,Positive,"Minor grammar (""foods"")"
+Nice place for hang out,4,Positive,English,Positive,"Minor grammar (""for hang out"")"
+Delicious shopping buddy. Who is used to eating baba nyonya cuisine can try it.,4,Positive,Malaysian English,Positive,"Local cuisine (""baba nyonya""); odd phrasing/typo (""shopping buddy"")"
+Food is exceptionally good...,5,Positive,English,Positive,Ellipsis used
+Good seafood restaurant,4,Positive,English,Positive,Short positive review
