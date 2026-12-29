@@ -14,8 +14,10 @@ Course: JIE43303 Natural Language Processing
 | Nur Anis Natasha binti Mohd Fauzan | Evaluation and integration |
 
 ## Data
-Stored in Google Drive: (link)
-Original source: (Kaggle link)
+Malaysia Restaurant Review Datasets by Choon Khon Ng (2022), from Google reviews and TripAdvisor:
+https://www.kaggle.com/datasets/choonkhonng/malaysia-restaurant-review-datasets
+
+We use `GoogleReview_data_cleaned.csv`. The notebook downloads it from Kaggle, so it is not stored in this repository.
 
 ## How to run
 1. Add the Drive folder as a shortcut in My Drive.
