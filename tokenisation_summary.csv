@@ -1,9 +1,0 @@
-Metric,Value
-Total tokenised reviews,222011.0
-Total tokens,4014052.0
-Unique unigrams,52014.0
-Unique bigrams,669882.0
-Average tokens per review,18.08
-Minimum tokens per review,1.0
-Maximum tokens per review,533.0
-Unique negation bigrams,4494.0
