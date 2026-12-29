@@ -1,0 +1,4 @@
+Sentiment,Training_Count,Class_Weight,Percentage
+Negative,16087,3.214313835187833,10.37
+Neutral,17362,2.9782667127443077,11.19
+Positive,121677,0.42496664666836514,78.44

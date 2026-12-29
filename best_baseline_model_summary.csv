@@ -1,0 +1,2 @@
+Rank,Model,Accuracy,Macro_Precision,Macro_Recall,Macro_F1,Weighted_F1,Training_Time_Seconds,Selection_Metric
+1,Logistic Regression - Unigram + Bigram,0.8594708885565469,0.7160982683952332,0.6298476195926078,0.6561524455530615,0.8407276382549631,25.8774,Validation Macro F1

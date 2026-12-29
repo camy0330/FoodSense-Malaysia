@@ -1,0 +1,6 @@
+Metric,Value
+Reviews before deduplication,222011
+Conflicting records removed,14421
+Duplicate records removed after conflict removal,13682
+Final unique reviews,193908
+Total removed records,28103
