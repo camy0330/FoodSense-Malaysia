@@ -1,0 +1,31 @@
+{
+    "project": "FoodSense Malaysia",
+    "member": "Member 2",
+    "selected_model": "Logistic Regression - Unigram + Bigram",
+    "classifier": "LogisticRegression",
+    "representation": "TF-IDF",
+    "ngram_range": [
+        1,
+        2
+    ],
+    "vocabulary_size": 30000,
+    "class_weight": null,
+    "sentiment_classes": [
+        "Negative",
+        "Neutral",
+        "Positive"
+    ],
+    "training_samples": 155126,
+    "validation_samples": 19391,
+    "testing_samples": 19391,
+    "selection_metric": "Validation Macro F1",
+    "validation_metrics": {
+        "accuracy": 0.8594708885565469,
+        "macro_precision": 0.7160982683952332,
+        "macro_recall": 0.6298476195926078,
+        "macro_f1": 0.6561524455530615,
+        "weighted_f1": 0.8407276382549631
+    },
+    "final_test_evaluation_performed": false,
+    "random_state": 42
+}
